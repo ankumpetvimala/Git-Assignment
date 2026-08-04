@@ -1,0 +1,13 @@
+*.log
+
+node_modules/
+
+.vscode/
+
+.env
+
+dist/
+
+build/
+
+*.tmp
